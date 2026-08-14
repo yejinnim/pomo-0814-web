@@ -12,9 +12,23 @@ let remainingSeconds = TOTAL_SECONDS;
 let timerId = null;
 
 const timeDisplay = document.getElementById("time-display");
+const currentTimeDisplay = document.getElementById("current-time");
 const startBtn = document.getElementById("start-btn");
 const stopBtn = document.getElementById("stop-btn");
 const resetBtn = document.getElementById("reset-btn");
+
+// 현재 시각을 오전/오후 hh:mm:ss 형식으로 화면에 표시
+function renderCurrentTime() {
+  const now = new Date();
+  currentTimeDisplay.textContent = now.toLocaleTimeString("ko-KR", {
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+  });
+}
+
+renderCurrentTime();
+setInterval(renderCurrentTime, 1000);
 
 // 남은 시간을 mm:ss 형식 문자열로 변환
 function formatTime(totalSeconds) {
