@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff6b6b, #f06595);
+  font-family: "Segoe UI", "Pretendard", Arial, sans-serif;
+}
+
+.timer-card {
+  position: relative;
+  width: 360px;
+  max-width: 90vw;
+  padding: 48px 32px 40px;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.settings-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: #f1f3f5;
+  font-size: 18px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.settings-btn:hover {
+  background: #e9ecef;
+  transform: rotate(30deg);
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #f06595;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.time-display {
+  font-size: 72px;
+  font-weight: 700;
+  color: #343a40;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 32px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  min-width: 90px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-start {
+  background: #51cf66;
+  color: #ffffff;
+}
+
+.btn-stop {
+  background: #ffa94d;
+  color: #ffffff;
+}
+
+.btn-reset {
+  background: #adb5bd;
+  color: #ffffff;
+}
